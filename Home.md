@@ -1,1 +1,12 @@
+# Curve Editorの使い方
+ここでは、Curve Editorの詳しい使い方・仕様について解説していきます。
 
+### [編集モード](https://github.com/mimaraka/aviutl-plugin-curve_editor/wiki/%E7%B7%A8%E9%9B%86%E3%83%A2%E3%83%BC%E3%83%89)
+
+### [エディタ](https://github.com/mimaraka/aviutl-plugin-curve_editor/wiki/%E3%82%A8%E3%83%87%E3%82%A3%E3%82%BF)
+
+### [右クリックメニュー](https://github.com/mimaraka/aviutl-plugin-curve_editor/wiki/%E5%8F%B3%E3%82%AF%E3%83%AA%E3%83%83%E3%82%AF%E3%83%A1%E3%83%8B%E3%83%A5%E3%83%BC)
+
+### [設定](https://github.com/mimaraka/aviutl-plugin-curve_editor/wiki/%E8%A8%AD%E5%AE%9A)
+
+### [注意事項](https://github.com/mimaraka/aviutl-plugin-curve_editor/wiki/%E6%B3%A8%E6%84%8F%E4%BA%8B%E9%A0%85)
