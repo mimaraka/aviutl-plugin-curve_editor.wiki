@@ -3,6 +3,8 @@
 
 ### [編集モード](https://github.com/mimaraka/aviutl-plugin-curve_editor/wiki/%E7%B7%A8%E9%9B%86%E3%83%A2%E3%83%BC%E3%83%89)
 
+### [上部メニュー](https://github.com/mimaraka/aviutl-plugin-curve_editor/wiki/%E4%B8%8A%E9%83%A8%E3%83%A1%E3%83%8B%E3%83%A5%E3%83%BC)
+
 ### [エディタ](https://github.com/mimaraka/aviutl-plugin-curve_editor/wiki/%E3%82%A8%E3%83%87%E3%82%A3%E3%82%BF)
 
 ### [右クリックメニュー](https://github.com/mimaraka/aviutl-plugin-curve_editor/wiki/%E5%8F%B3%E3%82%AF%E3%83%AA%E3%83%83%E3%82%AF%E3%83%A1%E3%83%8B%E3%83%A5%E3%83%BC)
