@@ -1,5 +1,5 @@
 # Curve Editorの使い方
-ここでは、Curve Editorの詳しい使い方・仕様について解説していきます。
+ここでは、Curve Editorの詳しい使い方・仕様について解説しています。
 
 ### [編集モード](https://github.com/mimaraka/aviutl-plugin-curve_editor/wiki/%E7%B7%A8%E9%9B%86%E3%83%A2%E3%83%BC%E3%83%89)
 
