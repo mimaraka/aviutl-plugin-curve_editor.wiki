@@ -13,8 +13,8 @@
 
 ### [設定](https://github.com/mimaraka/aviutl-plugin-curve_editor/wiki/%E8%A8%AD%E5%AE%9A)
 
-### [開発者向け情報](https://github.com/mimaraka/aviutl-plugin-curve_editor/wiki/%E9%96%8B%E7%99%BA%E8%80%85%E5%90%91%E3%81%91%E6%83%85%E5%A0%B1)
-
 ### [注意事項](https://github.com/mimaraka/aviutl-plugin-curve_editor/wiki/%E6%B3%A8%E6%84%8F%E4%BA%8B%E9%A0%85)
 
 ### [トラブルシューティング](https://github.com/mimaraka/aviutl-plugin-curve_editor/wiki/%E3%83%88%E3%83%A9%E3%83%96%E3%83%AB%E3%82%B7%E3%83%A5%E3%83%BC%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0)
+
+### [開発者向け情報](https://github.com/mimaraka/aviutl-plugin-curve_editor/wiki/%E9%96%8B%E7%99%BA%E8%80%85%E5%90%91%E3%81%91%E6%83%85%E5%A0%B1)
